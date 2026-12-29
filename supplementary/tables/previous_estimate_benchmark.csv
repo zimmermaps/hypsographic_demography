@@ -1,0 +1,4 @@
+elevation_threshold_m,reference_year_previous_estimate,previous_estimate_landscan_people,current_reference_year,current_worldpop_people,absolute_difference_people,relative_difference_percent_vs_previous,comparison
+1500,2019,500300000.0,2025,534067781.6651984,33767781.665198386,6.749506629062239,different population products/reference years; not independent validation
+2500,2019,81600000.0,2025,78168802.73392087,-3431197.266079128,-4.204898610391088,different population products/reference years; not independent validation
+3500,2019,14400000.0,2025,12096753.226757579,-2303246.7732424214,-15.994769258627926,different population products/reference years; not independent validation

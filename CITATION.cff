@@ -1,34 +1,17 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite the software as below."
+message: "Please cite this software if you use the analysis code."
 
-title: "Hypsographic Demography: Global Population Structure and Change Across Elevation Gradients"
+title: "Hypsographic Demography: Data and Reproducible Analysis Code"
 type: software
 
 authors:
   - family-names: "Zimmer"
     given-names: "Andrew"
+    affiliation: "Oak Ridge National Laboratory"
     orcid: "https://orcid.org/0000-0001-7683-8713"
 
 repository-code: "https://github.com/zimmermaps/hypsographic_demography"
-url: "https://github.com/zimmermaps/hypsographic_demography"
+url: "https://github.com/zimmermaps/hypsographic_demography/tree/v1.1.0"
 
-version: "1.0.0"
-date-released: "2026-09-09"
+version: "1.1.0"
 license: "MIT"
-
-abstract: >
-  Reproducible analysis code accompanying the manuscript
-  "Hypsographic Demography: Global Population Structure and Change Across
-  Elevation Gradients" and the Global Elevation–Settlement Demographic
-  Dataset (GESD), version 1. The workflows reproduce the manuscript figures,
-  demographic summaries, within-country comparisons, and sensitivity analyses.
-
-keywords:
-  - hypsographic demography
-  - population
-  - elevation
-  - settlement
-  - rural-urban
-  - age structure
-  - demographic change
-  - global population

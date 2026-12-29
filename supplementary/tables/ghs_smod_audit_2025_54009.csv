@@ -1,0 +1,11 @@
+source_code,source_class,analysis_group,action,pixel_count,share_of_retained_pixels_percent
+-200,NoData,Excluded,exclude,0,
+0,Unclassified (not in official legend),Excluded,exclude,0,
+10,Water,Excluded,exclude,365188477,
+11,Very low density rural,Low-density rural,combine with code 12,135690412,92.943732
+12,Low density rural,Low-density rural,combine with code 11,6166252,4.223692
+13,Rural cluster,Rural cluster,retain,790603,0.541539
+21,Suburban or peri-urban,Peri-urban,retain,2189006,1.499401
+22,Semi-dense urban cluster,Semi-dense urban,retain,190819,0.130705
+23,Dense urban cluster,Dense urban,retain,312970,0.214375
+30,Urban centre,Urban centre,retain,651937,0.446557

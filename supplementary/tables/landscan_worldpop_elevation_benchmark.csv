@@ -1,0 +1,6 @@
+elevation_group,landscan_2019_population_millions,landscan_share_percent,worldpop_2025_population_millions,worldpop_share_percent,population_difference_millions_worldpop_minus_landscan,share_difference_percentage_points_worldpop_minus_landscan
+<500 m,5821.540,76.555,6242.358,76.157,420.818,-0.398
+"500-1,499 m",1282.519,16.866,1420.290,17.328,137.771,0.462
+"1,500-2,499 m",418.770,5.507,455.899,5.562,37.129,0.055
+"2,500-3,499 m",67.138,0.883,66.072,0.806,-1.066,-0.077
+"≥3,500 m",14.424,0.190,12.097,0.148,-2.327,-0.042

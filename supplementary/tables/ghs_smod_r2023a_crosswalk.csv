@@ -1,0 +1,11 @@
+source_code,source_class,analysis_group,action
+11,Very low density rural,Low-density rural,combine with code 12
+12,Low density rural,Low-density rural,combine with code 11
+13,Rural cluster,Rural cluster,retain
+21,Suburban or peri-urban,Peri-urban,retain
+22,Semi-dense urban cluster,Semi-dense urban,retain
+23,Dense urban cluster,Dense urban,retain
+30,Urban centre,Urban centre,retain
+10,Water,Excluded,exclude
+-200,NoData,Excluded,exclude
+0,Unclassified (not in official legend),Excluded,exclude

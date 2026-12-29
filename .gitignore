@@ -23,8 +23,6 @@ hypsographic_demography_download/
 *.env
 .env
 .vscode/
-.codex/
-.agents/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/

@@ -1,0 +1,22 @@
+{
+  "title": "Global Elevation–Settlement Demographic Dataset (GESD)",
+  "version": "1.1.0",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Zimmer, Andrew",
+      "affiliation": "Oak Ridge National Laboratory",
+      "orcid": "0000-0001-7683-8713"
+    }
+  ],
+  "description": "Population by age, sex, elevation and settlement class in 2015 and 2025, derived from WorldPop Global 2, GMTED2010 and GHS-SMOD. Version 1.1.0 includes the data and code for Supporting Information Tables S1–S18 and Figure S1 of Hypsographic Demography: Global Population Structure and Change Across Elevation Gradients.",
+  "notes": "Derived data and figures are licensed under CC BY 4.0 and code under MIT. Third-party materials retain their original licenses.",
+  "keywords": [
+    "elevation",
+    "population change",
+    "age structure",
+    "settlement"
+  ]
+}

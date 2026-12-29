@@ -1,0 +1,9 @@
+continent,elevation_group,population_2015,population_2025,absolute_change_2015_2025,percent_change_2015_2025,small_absolute_change_flag,flag_definition
+Africa,>=3500m,140106.53951906832,179582.50214128752,39475.9626222192,28.1756745671722,True,"absolute modeled change <100,000 people; percentage rate may be unstable"
+Europe,500-1499m,53503302.11454774,53540220.30150852,36918.18696078658,0.0690016980293042,True,"absolute modeled change <100,000 people; percentage rate may be unstable"
+Europe,1500-2499m,564264.8910252254,573059.3822108823,8794.491185656865,1.558574939808493,True,"absolute modeled change <100,000 people; percentage rate may be unstable"
+Europe,2500-3499m,7129.153346141796,7297.028642482846,167.87529634105067,2.3547718528442454,True,"absolute modeled change <100,000 people; percentage rate may be unstable"
+Europe,>=3500m,115.64036167725676,125.26213322605676,9.621771548799984,8.320426717147079,True,"absolute modeled change <100,000 people; percentage rate may be unstable"
+North America,>=3500m,7405.561080112469,8445.873035347156,1040.311955234687,14.047712846882463,True,"absolute modeled change <100,000 people; percentage rate may be unstable"
+Oceania,2500-3499m,121004.34269153996,158036.55786748274,37032.21517594278,30.604038129725648,True,"absolute modeled change <100,000 people; percentage rate may be unstable"
+Oceania,>=3500m,239.26602959151205,252.1027606386342,12.836731047122155,5.365045371897432,True,"absolute modeled change <100,000 people; percentage rate may be unstable"

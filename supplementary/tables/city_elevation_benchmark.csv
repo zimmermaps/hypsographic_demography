@@ -1,0 +1,4 @@
+source_doi,reference_year,unit,elevation_source,lower_m,upper_m,population_millions,measure
+10.3389/fhumd.2026.1749774,2024,city or town,SRTM point elevation,1500,2500,363.1,non-cumulative band
+10.3389/fhumd.2026.1749774,2024,city or town,SRTM point elevation,2500,3500,54.9,non-cumulative band
+10.3389/fhumd.2026.1749774,2024,city or town,SRTM point elevation,3500,5500,15.4,non-cumulative band

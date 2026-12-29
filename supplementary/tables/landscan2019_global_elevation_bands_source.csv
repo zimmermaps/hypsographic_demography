@@ -1,0 +1,12 @@
+source_band,lower_elevation_m,upper_elevation_m,population_millions,source
+<500,,500,5821.540,"Tremblay and Ainslie (2021), Table 1 / Dataset S1"
+500-999,500,999,839.582,"Tremblay and Ainslie (2021), Table 1 / Dataset S1"
+1000-1499,1000,1499,442.937,"Tremblay and Ainslie (2021), Table 1 / Dataset S1"
+1500-1999,1500,1999,281.185,"Tremblay and Ainslie (2021), Table 1 / Dataset S1"
+2000-2499,2000,2499,137.585,"Tremblay and Ainslie (2021), Table 1 / Dataset S1"
+2500-2999,2500,2999,56.352,"Tremblay and Ainslie (2021), Table 1 / Dataset S1"
+3000-3499,3000,3499,10.786,"Tremblay and Ainslie (2021), Table 1 / Dataset S1"
+3500-3999,3500,3999,8.015,"Tremblay and Ainslie (2021), Table 1 / Dataset S1"
+4000-4499,4000,4499,4.385,"Tremblay and Ainslie (2021), Table 1 / Dataset S1"
+4500-4999,4500,4999,1.711,"Tremblay and Ainslie (2021), Table 1 / Dataset S1"
+>=5000,5000,,0.313,"Tremblay and Ainslie (2021), Table 1 / Dataset S1"

@@ -368,6 +368,8 @@ def load_regional_growth() -> pd.DataFrame:
         raise ValueError(f"Expected {expected} unique continent-elevation rows")
     if regional.isna().any().any():
         raise ValueError("Figure 3 regional table contains missing values")
+    # Table S5 flags the same cells in the absolute and percentage panels.
+    regional["small_change"] = regional["absolute_change_2015_2025"].abs() < 100_000
     return regional
 
 
@@ -407,6 +409,9 @@ def draw_growth_matrix(
         .reindex(index=matrix_elevation_order, columns=REGION_ORDER)
         .astype(float)
     )
+    flags = regional_growth.pivot(
+        index="elevation_group", columns="continent", values="small_change"
+    ).reindex_like(matrix)
     growth_cmap = mpl.colormaps["YlGnBu"].copy()
     growth_cmap.set_under(NEGATIVE_GROWTH_COLOR)
     growth_cmap.set_over("#081D58")
@@ -438,10 +443,11 @@ def draw_growth_matrix(
         for col in range(matrix.shape[1]):
             value = matrix.iat[row, col]
             color = growth_cmap(norm(value))
+            marker = "*" if flags.iat[row, col] else ""
             ax.text(
                 col,
                 row,
-                f"{value:.1f}",
+                f"{value:.1f}{marker}",
                 ha="center",
                 va="center",
                 fontsize=7.0,
@@ -508,6 +514,9 @@ def draw_absolute_change_matrix(
         .reindex(index=matrix_elevation_order, columns=REGION_ORDER)
         .astype(float)
     )
+    flags = regional_growth.pivot(
+        index="elevation_group", columns="continent", values="small_change"
+    ).reindex_like(matrix)
     matrix_millions = matrix / 1e6
     absolute_cmap = mpl.colormaps["YlOrRd"].copy()
     absolute_cmap.set_under(NEGATIVE_GROWTH_COLOR)
@@ -548,10 +557,11 @@ def draw_absolute_change_matrix(
             value_people = matrix.iat[row, col]
             value_millions = matrix_millions.iat[row, col]
             color = absolute_cmap(norm(value_millions))
+            marker = "*" if flags.iat[row, col] else ""
             ax.text(
                 col,
                 row,
-                format_absolute_change(value_people),
+                f"{format_absolute_change(value_people)}{marker}",
                 ha="center",
                 va="center",
                 fontsize=6.6,
